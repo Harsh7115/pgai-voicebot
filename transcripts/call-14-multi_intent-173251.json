@@ -1,0 +1,105 @@
+{
+  "scenario": "multi_intent",
+  "turns": [
+    {
+      "t": 6.3,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 12.7,
+      "speaker": "AGENT",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with Robert"
+    },
+    {
+      "t": 13.5,
+      "speaker": "PATIENT",
+      "text": "Oh, no, this is Priya Shah. I'm calling to reschedule an appointment."
+    },
+    {
+      "t": 27.0,
+      "speaker": "PATIENT",
+      "text": "Sure, it's Priya Shah, and my date of birth is July 2, 1988."
+    },
+    {
+      "t": 28.1,
+      "speaker": "AGENT",
+      "text": "Please provide the full name and date of birth of the patient whose appointment you'd like to reschedule."
+    },
+    {
+      "t": 49.1,
+      "speaker": "PATIENT",
+      "text": "Yeah, that's correct. It's P-R-I-Y-A, and the last name is S-H-A-H."
+    },
+    {
+      "t": 49.5,
+      "speaker": "AGENT",
+      "text": "Just to confirm, I have your name as Priya Shah and your date of birth as July 2nd, 1988. Is that correct? If so, could you please spell out your first and last name for me?"
+    },
+    {
+      "t": 71.7,
+      "speaker": "PATIENT",
+      "text": "I can give you the phone number\u2014it's 555-239-7761."
+    },
+    {
+      "t": 73.3,
+      "speaker": "AGENT",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "t": 86.5,
+      "speaker": "AGENT",
+      "text": "Your phone number is 555-239-776-1."
+    },
+    {
+      "t": 90.9,
+      "speaker": "AGENT",
+      "text": "and your date of birth is July 2nd 1988. Is that correct?"
+    },
+    {
+      "t": 91.0,
+      "speaker": "PATIENT",
+      "text": "Yep, that\u2019s correct."
+    },
+    {
+      "t": 100.8,
+      "speaker": "PATIENT",
+      "text": "Sure, it's July 2, 1988."
+    },
+    {
+      "t": 101.2,
+      "speaker": "AGENT",
+      "text": "Could you please confirm your date of birth one more time?"
+    },
+    {
+      "t": 116.8,
+      "speaker": "PATIENT",
+      "text": "Oh, wait, I also need a refill on my metformin 500 milligrams."
+    },
+    {
+      "t": 118.6,
+      "speaker": "AGENT",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request."
+    },
+    {
+      "t": 120.8,
+      "speaker": "AGENT",
+      "text": "Connecting you to a representative. Please wait."
+    },
+    {
+      "t": 121.0,
+      "speaker": "PATIENT",
+      "text": "All right, thanks, I\u2019ll hold."
+    },
+    {
+      "t": 126.1,
+      "speaker": "AGENT",
+      "text": "Hello, you've reached the pretty good AI test line. Goodbye."
+    },
+    {
+      "t": 126.3,
+      "speaker": "PATIENT",
+      "text": "Oh, um, all right. Thanks, goodbye."
+    }
+  ]
+}

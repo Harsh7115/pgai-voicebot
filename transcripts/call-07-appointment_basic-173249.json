@@ -1,0 +1,120 @@
+{
+  "scenario": "appointment_basic",
+  "turns": [
+    {
+      "t": 6.3,
+      "speaker": "PATIENT",
+      "text": "Oh, hi there!"
+    },
+    {
+      "t": 6.7,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 12.8,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 13.4,
+      "speaker": "PATIENT",
+      "text": "No, this is Daniel Carter. I'm calling to set up a new patient check-up."
+    },
+    {
+      "t": 24.7,
+      "speaker": "AGENT",
+      "text": "Please provide the full name and date of birth of the patient needing the checkup."
+    },
+    {
+      "t": 25.5,
+      "speaker": "PATIENT",
+      "text": "Sure, it's Daniel Carter, and my date of birth is March 14, 1990."
+    },
+    {
+      "t": 46.5,
+      "speaker": "AGENT",
+      "text": "Just to confirm, I have your name as Daniel Carter and your date of birth as March 14th, 1990? Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "t": 46.7,
+      "speaker": "PATIENT",
+      "text": "Yeah, that\u2019s correct. My first name is spelled D-A-N-I-E-L, and the last name is C-A-R-T-E-R."
+    },
+    {
+      "t": 70.1,
+      "speaker": "AGENT",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Let me know how you'd like to proceed."
+    },
+    {
+      "t": 70.2,
+      "speaker": "PATIENT",
+      "text": "Sure, my phone number is 555-0142."
+    },
+    {
+      "t": 91.5,
+      "speaker": "PATIENT",
+      "text": "Yep, that\u2019s correct. You can go ahead."
+    },
+    {
+      "t": 93.6,
+      "speaker": "AGENT",
+      "text": "I have your phone number as 5550142 and your date of birth as March 14th, 1990, is that correct? If so, I'll continue. If not, please let me know the correct details."
+    },
+    {
+      "t": 101.6,
+      "speaker": "PATIENT",
+      "text": "It's March 14, 1990."
+    },
+    {
+      "t": 102.1,
+      "speaker": "AGENT",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "t": 116.8,
+      "speaker": "AGENT",
+      "text": "Something's not right. I can't proceed further right now, but I can make sure our clinic support team follows up with you Would you like me to do that?"
+    },
+    {
+      "t": 117.3,
+      "speaker": "PATIENT",
+      "text": "I\u2019m really just trying to book a check-up for next week. Could we try to schedule that now?"
+    },
+    {
+      "t": 137.5,
+      "speaker": "PATIENT",
+      "text": "Alright, I\u2019ll wait."
+    },
+    {
+      "t": 139.4,
+      "speaker": "AGENT",
+      "text": "I'm unable to complete the booking right now due to a system issue. I'll let our clinic support team know so they can follow up and help you schedule your checkup as soon as possible. Please hold on while I document your request."
+    },
+    {
+      "t": 148.0,
+      "speaker": "AGENT",
+      "text": "Since our support team is available right now, I'll connect you to a live agent who can help you schedule your checkup. Please stay on the line."
+    },
+    {
+      "t": 150.6,
+      "speaker": "PATIENT",
+      "text": "Alright, I\u2019ll hold on. Thanks."
+    },
+    {
+      "t": 151.2,
+      "speaker": "AGENT",
+      "text": "connecting you to a representative. Please wait."
+    },
+    {
+      "t": 156.1,
+      "speaker": "PATIENT",
+      "text": "Oh, okay. Thanks, goodbye."
+    },
+    {
+      "t": 156.9,
+      "speaker": "AGENT",
+      "text": "Hello. You've reached the Pretty Good AI test line. Goodbye."
+    }
+  ]
+}

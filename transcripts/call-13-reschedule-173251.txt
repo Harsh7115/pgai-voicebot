@@ -1,0 +1,37 @@
+Scenario: reschedule
+============================================================
+
+[00:07] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[00:12] AGENT: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Robert?
+
+[00:13] PATIENT: Oh, sorry, no, this is Daniel Carter. I'm calling to adjust my appointment.
+
+[00:28] AGENT: Please provide the full name and date of birth of the patient so I can look up the chart.
+
+[00:28] PATIENT: Sure, it's Daniel Carter, and my date of birth is March 14, 1990.
+
+[00:48] AGENT: Just to confirm, I have your name as Daniel Carter, and your date of birth as March 14th, 1990. Is that correct? If so, please spot your first and last name for me.
+
+[00:49] PATIENT: Yeah, that’s correct. It’s D-A-N-I-E-L, and last name C-A-R-T-E-R.
+
+[01:12] PATIENT: Let’s go with my name and date of birth. That should work.
+
+[01:13] AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure I can confirm your name and date of birth again, which would you prefer?
+
+[01:24] PATIENT: Sure, first name Daniel: D-A-N-I-E-L, last name Carter: C-A-R-T-E-R, and my date of birth is March 14, 1990.
+
+[01:24] AGENT: Please spell your first and last name for me one more time and confirm your date of birth.
+
+[01:52] AGENT: something's not right. I'm unable to verify your information at the moment. I'll let our clinic support team know so they can follow up with you. Please stay on the line while I document this for our team.
+
+[01:52] PATIENT: Actually, could we just try rescheduling my appointment now if possible?
+
+[02:03] PATIENT: Oh, actually, I just want to move my appointment
+
+[02:04] AGENT: Connecting you to a representative. Please wait.
+
+[02:08] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+
+[02:08] PATIENT: Wait, I still need to reschedule—hello?
+

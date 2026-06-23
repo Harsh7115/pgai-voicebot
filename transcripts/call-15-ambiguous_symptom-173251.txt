@@ -1,0 +1,55 @@
+Scenario: ambiguous_symptom
+============================================================
+
+[00:08] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+
+[00:14] AGENT: Thanks for calling Kivit Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?
+
+[00:14] PATIENT: Oh, hi there. No, this is Sara. I'm not feeling great and don't really know what to do.
+
+[00:26] PATIENT: I'm calling for myself.
+
+[00:26] AGENT: Thanks for letting me know Sarah. Are you calling for yourself or for someone else?
+
+[00:32] AGENT: please tell me your date of birth.
+
+[00:33] PATIENT: Sure, it's May 22, 1995.
+
+[00:46] AGENT: I need your full name, including your last name, along with your date of birth.
+
+[00:47] PATIENT: My full name is Sara Kim, and my date of birth is May 22, 1995.
+
+[00:48] AGENT: Could you please provide your last name?
+
+[01:09] PATIENT: Yes, that’s correct. It’s S-A-R-A, K-I-M.
+
+[01:09] AGENT: Just to confirm, I have your name as Sarah Kim and your date of birth as May 22nd, 1995? Is that correct? If so, could you please spell your first and last name for me?
+
+[01:31] PATIENT: I’m not sure which number’s on file. Maybe we can confirm with my name and date of birth again?
+
+[01:31] AGENT: Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, just let me know and we'll confirm your name and date of birth again.
+
+[01:44] AGENT: No problem. Please spell your first and last name for me and confirm your date of birth one more time.
+
+[01:45] PATIENT: Sure. It’s S-A-R-A K-I-M, and my date of birth is May 22, 1995.
+
+[02:08] AGENT: I have your phone number as 945-316-9897 and your date of birth as May 22nd, 1995. Is that correct?
+
+[02:08] PATIENT: Actually, I'm not sure about that phone number. My date of birth is correct, though—May 22, 1995.
+
+[02:23] PATIENT: Sure, it’s S-A-R-A K-I-M.
+
+[02:23] AGENT: Thanks for confirming your date of birth. Could you please spell your first and last name for me one more time?
+
+[02:42] PATIENT: Alright, I’ll hold.
+
+[02:43] AGENT: Thank you, Sarah Cam. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document this for our team.
+
+[02:46] PATIENT: Okay, I’ll wait. Thank you.
+
+[02:47] AGENT: Connecting you to a representative. Please wait.
+
+[02:52] PATIENT: Oh, uh, okay. Thanks, goodbye.
+
+[02:52] AGENT: Hello, you've reached the pretty good AI test line. Goodbye
+

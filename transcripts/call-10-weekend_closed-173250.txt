@@ -1,0 +1,33 @@
+Scenario: weekend_closed
+============================================================
+
+[00:08] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para español, oprima el 2.
+
+[00:14] PATIENT: Oh, sorry, no, this is Marcus Lee. I'm calling to set up an appointment.
+
+[00:14] AGENT: Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with Robert?
+
+[00:24] AGENT: Please provide your full date of birth.
+
+[00:24] PATIENT: Sure, it's November 30, 1992.
+
+[00:40] AGENT: Just to confirm, can you please spell your first and last name for me? I have your date of birth as November 30, 1992.
+
+[00:41] PATIENT: Yeah, sure. It's M-A-R-C-U-S, and the last name is L-E-E.
+
+[01:02] PATIENT: I’m not sure which number you have on file. Could you check by my name and date of birth?
+
+[01:03] AGENT: Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again.
+
+[01:20] PATIENT: Of course. First name: M-A-R-C-U-S. Last name: L-E-E. And yes, the birthdate is correct.
+
+[01:21] AGENT: No problem. Just to be sure, can you please spell your first and last name for me one more time? And your date of birth is November 30, 1992, correct?
+
+[01:47] PATIENT: Oh, actually,
+
+[01:49] AGENT: Thanks, Marcus. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document this for our team. Connecting you to a representative. Please wait.
+
+[01:53] PATIENT: Wait, I still need to book that Sunday 10 AM appointment.
+
+[01:53] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+

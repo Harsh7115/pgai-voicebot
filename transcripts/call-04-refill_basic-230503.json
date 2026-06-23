@@ -1,0 +1,70 @@
+{
+  "scenario": "refill_basic",
+  "turns": [
+    {
+      "t": 6.4,
+      "speaker": "AGENT",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 6.8,
+      "speaker": "PATIENT",
+      "text": "Hi, yeah, I need to get a refill on my blood-pressure meds."
+    },
+    {
+      "t": 9.0,
+      "speaker": "AGENT",
+      "text": "Thanks for coming."
+    },
+    {
+      "t": 9.1,
+      "speaker": "PATIENT",
+      "text": "Hi, yeah, I'm calling to get a refill on my blood-pressure medication."
+    },
+    {
+      "t": 21.1,
+      "speaker": "AGENT",
+      "text": "I'll document your request and let our clinic support team know. They will get back to you as soon as they can."
+    },
+    {
+      "t": 21.4,
+      "speaker": "PATIENT",
+      "text": "Wait, I was hoping we could do this now\u2014can you help me refill it right away?"
+    },
+    {
+      "t": 36.2,
+      "speaker": "AGENT",
+      "text": "can help with that. Let me get this documented for the clinic support team so they can review the refill request."
+    },
+    {
+      "t": 36.5,
+      "speaker": "PATIENT",
+      "text": "Sure, what do you need from me to get it started?"
+    },
+    {
+      "t": 45.9,
+      "speaker": "AGENT",
+      "text": "I'll connect you to our clinic support team. Please stay on the line."
+    },
+    {
+      "t": 49.5,
+      "speaker": "PATIENT",
+      "text": "Oh, um, all right, I'm waiting."
+    },
+    {
+      "t": 49.9,
+      "speaker": "AGENT",
+      "text": "connecting you to a representative. Please wait."
+    },
+    {
+      "t": 55.7,
+      "speaker": "PATIENT",
+      "text": "Wait, I'm not calling a test line, I\u2019m a patient. I need my lisinopril refill."
+    },
+    {
+      "t": 56.3,
+      "speaker": "AGENT",
+      "text": "Hello, you've reached the pretty good AI test line. Goodbye."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+Scenario: appointment_basic
+============================================================
+
+[00:06] PATIENT: Oh, hi there!
+
+[00:06] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[00:12] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?
+
+[00:13] PATIENT: No, this is Daniel Carter. I'm calling to set up a new patient check-up.
+
+[00:24] AGENT: Please provide the full name and date of birth of the patient needing the checkup.
+
+[00:25] PATIENT: Sure, it's Daniel Carter, and my date of birth is March 14, 1990.
+
+[00:46] AGENT: Just to confirm, I have your name as Daniel Carter and your date of birth as March 14th, 1990? Is that correct? If so, could you please spell your first and last name for me?
+
+[00:46] PATIENT: Yeah, that’s correct. My first name is spelled D-A-N-I-E-L, and the last name is C-A-R-T-E-R.
+
+[01:10] AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Let me know how you'd like to proceed.
+
+[01:10] PATIENT: Sure, my phone number is 555-0142.
+
+[01:31] PATIENT: Yep, that’s correct. You can go ahead.
+
+[01:33] AGENT: I have your phone number as 5550142 and your date of birth as March 14th, 1990, is that correct? If so, I'll continue. If not, please let me know the correct details.
+
+[01:41] PATIENT: It's March 14, 1990.
+
+[01:42] AGENT: Please provide your date of birth.
+
+[01:56] AGENT: Something's not right. I can't proceed further right now, but I can make sure our clinic support team follows up with you Would you like me to do that?
+
+[01:57] PATIENT: I’m really just trying to book a check-up for next week. Could we try to schedule that now?
+
+[02:17] PATIENT: Alright, I’ll wait.
+
+[02:19] AGENT: I'm unable to complete the booking right now due to a system issue. I'll let our clinic support team know so they can follow up and help you schedule your checkup as soon as possible. Please hold on while I document your request.
+
+[02:28] AGENT: Since our support team is available right now, I'll connect you to a live agent who can help you schedule your checkup. Please stay on the line.
+
+[02:30] PATIENT: Alright, I’ll hold on. Thanks.
+
+[02:31] AGENT: connecting you to a representative. Please wait.
+
+[02:36] PATIENT: Oh, okay. Thanks, goodbye.
+
+[02:36] AGENT: Hello. You've reached the Pretty Good AI test line. Goodbye.
+

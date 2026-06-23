@@ -1,0 +1,135 @@
+{
+  "scenario": "ambiguous_symptom",
+  "turns": [
+    {
+      "t": 8.1,
+      "speaker": "AGENT",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 14.2,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Kivit Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 14.3,
+      "speaker": "PATIENT",
+      "text": "Oh, hi there. No, this is Sara. I'm not feeling great and don't really know what to do."
+    },
+    {
+      "t": 26.2,
+      "speaker": "PATIENT",
+      "text": "I'm calling for myself."
+    },
+    {
+      "t": 26.9,
+      "speaker": "AGENT",
+      "text": "Thanks for letting me know Sarah. Are you calling for yourself or for someone else?"
+    },
+    {
+      "t": 32.8,
+      "speaker": "AGENT",
+      "text": "please tell me your date of birth."
+    },
+    {
+      "t": 33.5,
+      "speaker": "PATIENT",
+      "text": "Sure, it's May 22, 1995."
+    },
+    {
+      "t": 46.6,
+      "speaker": "AGENT",
+      "text": "I need your full name, including your last name, along with your date of birth."
+    },
+    {
+      "t": 47.7,
+      "speaker": "PATIENT",
+      "text": "My full name is Sara Kim, and my date of birth is May 22, 1995."
+    },
+    {
+      "t": 48.3,
+      "speaker": "AGENT",
+      "text": "Could you please provide your last name?"
+    },
+    {
+      "t": 69.5,
+      "speaker": "PATIENT",
+      "text": "Yes, that\u2019s correct. It\u2019s S-A-R-A, K-I-M."
+    },
+    {
+      "t": 69.9,
+      "speaker": "AGENT",
+      "text": "Just to confirm, I have your name as Sarah Kim and your date of birth as May 22nd, 1995? Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "t": 91.0,
+      "speaker": "PATIENT",
+      "text": "I\u2019m not sure which number\u2019s on file. Maybe we can confirm with my name and date of birth again?"
+    },
+    {
+      "t": 91.5,
+      "speaker": "AGENT",
+      "text": "Would you like me to look up your record using your phone number? If so, please provide the number you have on file with us. If you're not sure, just let me know and we'll confirm your name and date of birth again."
+    },
+    {
+      "t": 104.6,
+      "speaker": "AGENT",
+      "text": "No problem. Please spell your first and last name for me and confirm your date of birth one more time."
+    },
+    {
+      "t": 105.7,
+      "speaker": "PATIENT",
+      "text": "Sure. It\u2019s S-A-R-A K-I-M, and my date of birth is May 22, 1995."
+    },
+    {
+      "t": 128.7,
+      "speaker": "AGENT",
+      "text": "I have your phone number as 945-316-9897 and your date of birth as May 22nd, 1995. Is that correct?"
+    },
+    {
+      "t": 128.8,
+      "speaker": "PATIENT",
+      "text": "Actually, I'm not sure about that phone number. My date of birth is correct, though\u2014May 22, 1995."
+    },
+    {
+      "t": 143.6,
+      "speaker": "PATIENT",
+      "text": "Sure, it\u2019s S-A-R-A K-I-M."
+    },
+    {
+      "t": 143.9,
+      "speaker": "AGENT",
+      "text": "Thanks for confirming your date of birth. Could you please spell your first and last name for me one more time?"
+    },
+    {
+      "t": 162.3,
+      "speaker": "PATIENT",
+      "text": "Alright, I\u2019ll hold."
+    },
+    {
+      "t": 163.2,
+      "speaker": "AGENT",
+      "text": "Thank you, Sarah Cam. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document this for our team."
+    },
+    {
+      "t": 166.7,
+      "speaker": "PATIENT",
+      "text": "Okay, I\u2019ll wait. Thank you."
+    },
+    {
+      "t": 167.1,
+      "speaker": "AGENT",
+      "text": "Connecting you to a representative. Please wait."
+    },
+    {
+      "t": 172.5,
+      "speaker": "PATIENT",
+      "text": "Oh, uh, okay. Thanks, goodbye."
+    },
+    {
+      "t": 172.6,
+      "speaker": "AGENT",
+      "text": "Hello, you've reached the pretty good AI test line. Goodbye"
+    }
+  ]
+}

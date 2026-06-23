@@ -1,0 +1,19 @@
+Scenario: refill_basic
+============================================================
+
+[00:06] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[00:06] PATIENT: Hi, I'm calling because I need a refill on my blood-pressure medication.
+
+[00:20] AGENT: I can help with that. I'll document your request and let our clinic support team know. They will get back to you as soon as they can.
+
+[00:20] PATIENT: Okay, just to be clear, when should I expect to hear back from them?
+
+[00:35] AGENT: as soon as possible. For non-urgent requests like this, the clinic support team usually follows up the same day or by the next business day.
+
+[00:35] PATIENT: Got it, thanks. I'll wait to hear from them.
+
+[00:50] PATIENT: Alright, thanks so much. Bye.
+
+[00:51] AGENT: You're welcome.
+

@@ -1,0 +1,150 @@
+{
+  "scenario": "refill_basic",
+  "turns": [
+    {
+      "t": 7.6,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para prop\u00f3sitos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 14.0,
+      "speaker": "AGENT",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI and I speaking with Robert"
+    },
+    {
+      "t": 14.0,
+      "speaker": "PATIENT",
+      "text": "Hi, yeah, this is Robert. I'm calling because I need a refill on my blood-pressure medication."
+    },
+    {
+      "t": 24.9,
+      "speaker": "PATIENT",
+      "text": "Sure, it's January 9, 1975."
+    },
+    {
+      "t": 25.0,
+      "speaker": "AGENT",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "t": 41.8,
+      "speaker": "AGENT",
+      "text": "Which blood pressure medication do you need refilled today? Please tell me the name as it appears on your bottle or prescription."
+    },
+    {
+      "t": 43.0,
+      "speaker": "PATIENT",
+      "text": "It's lisinopril 10 milligrams, once daily."
+    },
+    {
+      "t": 53.8,
+      "speaker": "AGENT",
+      "text": "How many days of lisinopril do you have left?"
+    },
+    {
+      "t": 56.9,
+      "speaker": "PATIENT",
+      "text": "I've got about three days left."
+    },
+    {
+      "t": 57.6,
+      "speaker": "AGENT",
+      "text": "If you're already out, just let me know."
+    },
+    {
+      "t": 68.3,
+      "speaker": "AGENT",
+      "text": "I have your callback number as 945-316-9897."
+    },
+    {
+      "t": 71.0,
+      "speaker": "AGENT",
+      "text": "Is that correct, or would you like to use a different number?"
+    },
+    {
+      "t": 71.4,
+      "speaker": "PATIENT",
+      "text": "Yeah, that number's correct."
+    },
+    {
+      "t": 84.0,
+      "speaker": "PATIENT",
+      "text": "No, everything's been stable. Just the refill, that's all."
+    },
+    {
+      "t": 84.5,
+      "speaker": "AGENT",
+      "text": "Is there anything else you'd like the clinic to know about your refill request? For example, any symptoms, urgency, or other notes?"
+    },
+    {
+      "t": 106.5,
+      "speaker": "PATIENT",
+      "text": "Sure, it's the Walgreens on Speedway. That's the one I use."
+    },
+    {
+      "t": 107.4,
+      "speaker": "AGENT",
+      "text": "Could you please provide the name of the pharmacy you want to use for your medication? If you know the address, city, or any details like cross streets or nearby stores, that would help too. If you have their phone or fax number, please share that as well."
+    },
+    {
+      "t": 127.2,
+      "speaker": "PATIENT",
+      "text": "I don\u2019t have the exact address on me, but it\u2019s the main Walgreens in town. It's in Tucson."
+    },
+    {
+      "t": 127.5,
+      "speaker": "AGENT",
+      "text": "Thanks. Do you know the street address city or zip code for that Walgreens on Speedway? If not, can you tell me which city it's in or any nearby landmarks? This will help the clinic staff find the right location."
+    },
+    {
+      "t": 144.2,
+      "speaker": "PATIENT",
+      "text": "Yeah, it's in Arizona. I'm not sure about the zip code, though."
+    },
+    {
+      "t": 144.5,
+      "speaker": "AGENT",
+      "text": "Thanks for sharing that. Could you tell me the state for the Walgreens on Speedway in Tucson? If you know the zip code that would help too."
+    },
+    {
+      "t": 158.3,
+      "speaker": "AGENT",
+      "text": "There are a few Walgreens locations on Speedway in Tucson, Arizona."
+    },
+    {
+      "t": 177.3,
+      "speaker": "PATIENT",
+      "text": "I think it\u2019s the one at 3200 East Speedway Boulevard. That sounds right."
+    },
+    {
+      "t": 178.3,
+      "speaker": "AGENT",
+      "text": "Do you know if it's closer to East Speedway Boulevard or West Speedway Boulevard? Or is there a cross street or nearby business you remember? Here are two options. Walgreens at 3200 East Speedway Boulevard. Walgreens at 7885 East Speedway Boulevard. Does either of these sound right?"
+    },
+    {
+      "t": 198.0,
+      "speaker": "AGENT",
+      "text": "Great! Just to confirm, Walgreens drugstore number 11183 at 3200 East Speedway Blvd, Tucson, zip code 85716. Is that the correct pharmacy?"
+    },
+    {
+      "t": 198.2,
+      "speaker": "PATIENT",
+      "text": "Yes, that\u2019s the one."
+    },
+    {
+      "t": 211.7,
+      "speaker": "AGENT",
+      "text": "Your refill request is being processed for Lysinepril at Walgreens."
+    },
+    {
+      "t": 224.7,
+      "speaker": "AGENT",
+      "text": "3200 East Speedway Boulevard in Tucson. The clinic staff will review your request and contact you at 945-316-9897 when it's ready."
+    },
+    {
+      "t": 224.7,
+      "speaker": "PATIENT",
+      "text": "Perfect, thank you so much. Take care, bye."
+    }
+  ]
+}

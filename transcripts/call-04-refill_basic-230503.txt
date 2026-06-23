@@ -1,0 +1,29 @@
+Scenario: refill_basic
+============================================================
+
+[00:06] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el 2.
+
+[00:06] PATIENT: Hi, yeah, I need to get a refill on my blood-pressure meds.
+
+[00:09] AGENT: Thanks for coming.
+
+[00:09] PATIENT: Hi, yeah, I'm calling to get a refill on my blood-pressure medication.
+
+[00:21] AGENT: I'll document your request and let our clinic support team know. They will get back to you as soon as they can.
+
+[00:21] PATIENT: Wait, I was hoping we could do this now—can you help me refill it right away?
+
+[00:36] AGENT: can help with that. Let me get this documented for the clinic support team so they can review the refill request.
+
+[00:36] PATIENT: Sure, what do you need from me to get it started?
+
+[00:45] AGENT: I'll connect you to our clinic support team. Please stay on the line.
+
+[00:49] PATIENT: Oh, um, all right, I'm waiting.
+
+[00:49] AGENT: connecting you to a representative. Please wait.
+
+[00:55] PATIENT: Wait, I'm not calling a test line, I’m a patient. I need my lisinopril refill.
+
+[00:56] AGENT: Hello, you've reached the pretty good AI test line. Goodbye.
+

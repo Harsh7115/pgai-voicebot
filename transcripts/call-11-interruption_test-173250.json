@@ -1,0 +1,100 @@
+{
+  "scenario": "interruption_test",
+  "turns": [
+    {
+      "t": 6.9,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 13.9,
+      "speaker": "PATIENT",
+      "text": "Oh, sorry, yeah, I just need to book something this week."
+    },
+    {
+      "t": 13.9,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 22.1,
+      "speaker": "AGENT",
+      "text": "Can you please provide your date of birth?"
+    },
+    {
+      "t": 22.5,
+      "speaker": "PATIENT",
+      "text": "Yeah, it's November 30, 1992."
+    },
+    {
+      "t": 38.9,
+      "speaker": "PATIENT",
+      "text": "Actually, it's Marcus, not Robert. It's just a quick new appointment I need to set up."
+    },
+    {
+      "t": 39.0,
+      "speaker": "AGENT",
+      "text": "Thanks Robert. What type of appointment do you need? Is this for a new concern, a follow-up, a routine visit or something else?"
+    },
+    {
+      "t": 48.7,
+      "speaker": "AGENT",
+      "text": "Thanks for clarifying Marcus"
+    },
+    {
+      "t": 52.2,
+      "speaker": "PATIENT",
+      "text": "Yeah, that's right, a new patient consultation."
+    },
+    {
+      "t": 52.2,
+      "speaker": "AGENT",
+      "text": "Just to confirm, you'd like to book a new patient consultation, correct?"
+    },
+    {
+      "t": 63.1,
+      "speaker": "AGENT",
+      "text": "Do you have a specific provider you'd like to see or are you open to the first available?"
+    },
+    {
+      "t": 63.3,
+      "speaker": "PATIENT",
+      "text": "I'm open to the first available."
+    },
+    {
+      "t": 73.0,
+      "speaker": "AGENT",
+      "text": "We have openings this week and early next week. Do you have a preferred day or time of day?"
+    },
+    {
+      "t": 73.7,
+      "speaker": "PATIENT",
+      "text": "Um, actually, I was thinking, maybe Thursday afternoon?"
+    },
+    {
+      "t": 96.4,
+      "speaker": "PATIENT",
+      "text": "Let's go with 3 p.m., that works for me."
+    },
+    {
+      "t": 96.6,
+      "speaker": "AGENT",
+      "text": "We have Thursday afternoon openings with Dr. Dougie Houser. The first available is at 3 p.m. followed by 3.45 p.m. and 4.30 p.m. Would you like to book one of these times?"
+    },
+    {
+      "t": 118.1,
+      "speaker": "AGENT",
+      "text": "You're all set for a new patient consultation on Thursday, June 25 at 3 p.m. with Dr. Dovey-Hauser. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs if you have them."
+    },
+    {
+      "t": 120.9,
+      "speaker": "PATIENT",
+      "text": "No, that\u2019s all I needed. Thanks so much. Bye."
+    },
+    {
+      "t": 121.8,
+      "speaker": "AGENT",
+      "text": "Is there anything else I can help you with today?"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# NOTE: recordings/ and transcripts/ are intentionally NOT ignored —
+# they are required submission deliverables and should be committed.

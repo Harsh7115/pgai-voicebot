@@ -1,0 +1,135 @@
+{
+  "scenario": "refill_basic",
+  "turns": [
+    {
+      "t": 6.6,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 12.6,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 12.9,
+      "speaker": "PATIENT",
+      "text": "Uh, yeah, this is Robert. I'm calling to get a refill on my blood-pressure medication."
+    },
+    {
+      "t": 22.4,
+      "speaker": "AGENT",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "t": 23.1,
+      "speaker": "PATIENT",
+      "text": "Sure, it\u2019s January 9, 1975."
+    },
+    {
+      "t": 38.9,
+      "speaker": "PATIENT",
+      "text": "It's lisinopril 10 milligrams, once daily."
+    },
+    {
+      "t": 40.3,
+      "speaker": "AGENT",
+      "text": "Which blood medication do you need refilled today? Please tell me the name as it appears on your prescription bottle if you can."
+    },
+    {
+      "t": 49.7,
+      "speaker": "PATIENT",
+      "text": "I\u2019ve got about three days left."
+    },
+    {
+      "t": 51.7,
+      "speaker": "AGENT",
+      "text": "How many days of life in a pro do you have left? If you are already out, just let me know."
+    },
+    {
+      "t": 65.5,
+      "speaker": "PATIENT",
+      "text": "Yeah, that\u2019s correct."
+    },
+    {
+      "t": 65.5,
+      "speaker": "AGENT",
+      "text": "What is the best phone number for staff to call you back about this refill? I have your number as 945-316-9897. That correct?"
+    },
+    {
+      "t": 74.5,
+      "speaker": "PATIENT",
+      "text": "No, no symptoms, just need the refill."
+    },
+    {
+      "t": 75.1,
+      "speaker": "AGENT",
+      "text": "Do you have any symptoms or anything else you want the staff to know about your refill request?"
+    },
+    {
+      "t": 94.1,
+      "speaker": "AGENT",
+      "text": "Could you please provide the name of the pharmacy you want to use for your medication? If you know the address, city, or any details like cross streets or nearby stores, that would help too. If you have their phone or fax number, please share that as well."
+    },
+    {
+      "t": 94.5,
+      "speaker": "PATIENT",
+      "text": "It's the Walgreens on Speedway. That's where I usually go."
+    },
+    {
+      "t": 109.1,
+      "speaker": "AGENT",
+      "text": "Do you know the city and state for this Walgreens on Speedway? If you have the street address, zip code, or phone number, that would help as well."
+    },
+    {
+      "t": 109.2,
+      "speaker": "PATIENT",
+      "text": "It's in Tucson, Arizona. I don't have the exact address handy though."
+    },
+    {
+      "t": 131.3,
+      "speaker": "PATIENT",
+      "text": "I think it\u2019s the one near North Swan Road."
+    },
+    {
+      "t": 133.3,
+      "speaker": "AGENT",
+      "text": "There are a few Walgreens locations on Speedway in Tucson. Do you know if it's closer to North Swan Road, North Country Club Road, or another cross street? Or do you remember anything nearby, like a shopping center or landmark?"
+    },
+    {
+      "t": 156.5,
+      "speaker": "PATIENT",
+      "text": "I\u2019m pretty sure it\u2019s the one at 3200 East Speedway Boulevard."
+    },
+    {
+      "t": 157.3,
+      "speaker": "AGENT",
+      "text": "There are two Walgreens on Speedway near North Swan Road in Tucson 1. Walgreens at 3200 East Speedway Blvd. 2, Walgreens at 788 5 East Speedway Blvd. Does either of these sound right or do you remember if it's closer to downtown or further east?"
+    },
+    {
+      "t": 179.3,
+      "speaker": "PATIENT",
+      "text": "Yeah, that sounds right."
+    },
+    {
+      "t": 180.8,
+      "speaker": "AGENT",
+      "text": "Great. Just to confirm, Walgreens Drug Store number 11183 at 320 East Speedway Boulevard, Tucson, zip code 85716. Is that the correct pharmacy?"
+    },
+    {
+      "t": 204.3,
+      "speaker": "AGENT",
+      "text": "Your refill request for a license apparel will be sent to the team. They'll contact you as soon as possible at 945-316-9897 if they need anything else."
+    },
+    {
+      "t": 205.7,
+      "speaker": "AGENT",
+      "text": "Is there anything else I can help you with today?"
+    },
+    {
+      "t": 206.1,
+      "speaker": "PATIENT",
+      "text": "No, that's all I needed. Thanks so much. Bye."
+    }
+  ]
+}

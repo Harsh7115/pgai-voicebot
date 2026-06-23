@@ -1,0 +1,195 @@
+{
+  "scenario": "refill_basic",
+  "turns": [
+    {
+      "t": 5.9,
+      "speaker": "PATIENT",
+      "text": "Hi there, I'd like a refill of my blood pressure medication."
+    },
+    {
+      "t": 7.4,
+      "speaker": "PATIENT",
+      "text": "Hi there, how can I help you today?"
+    },
+    {
+      "t": 7.6,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 7.8,
+      "speaker": "AGENT",
+      "text": "Thanks."
+    },
+    {
+      "t": 13.9,
+      "speaker": "PATIENT",
+      "text": "Hey, I just need a refill on my blood-pressure medication."
+    },
+    {
+      "t": 14.2,
+      "speaker": "AGENT",
+      "text": "How can I help you today?"
+    },
+    {
+      "t": 26.4,
+      "speaker": "PATIENT",
+      "text": "Sure, do you need my information now?"
+    },
+    {
+      "t": 27.1,
+      "speaker": "AGENT",
+      "text": "I'll document your request and let our clinic support team know. They will get back to you as soon as they can."
+    },
+    {
+      "t": 34.5,
+      "speaker": "PATIENT",
+      "text": "It's Robert Nguyen."
+    },
+    {
+      "t": 35.4,
+      "speaker": "AGENT",
+      "text": "Yes. Please tell me your first name and last name."
+    },
+    {
+      "t": 42.1,
+      "speaker": "PATIENT",
+      "text": "Actually, I\u2019m already a patient there."
+    },
+    {
+      "t": 42.2,
+      "speaker": "AGENT",
+      "text": "I'll create a demo patient profile for Robert Nguyen."
+    },
+    {
+      "t": 54.4,
+      "speaker": "AGENT",
+      "text": "Your patient profile has been created successfully, and your date of birth is 7-4-2-0-0-0 for demo purposes. How may I help you today?"
+    },
+    {
+      "t": 54.8,
+      "speaker": "PATIENT",
+      "text": "Actually, my real date of birth is January 9, 1975."
+    },
+    {
+      "t": 65.1,
+      "speaker": "AGENT",
+      "text": "Which medication do you need refilled today?"
+    },
+    {
+      "t": 65.5,
+      "speaker": "PATIENT",
+      "text": "I need a refill for my lisinopril 10 milligrams."
+    },
+    {
+      "t": 74.2,
+      "speaker": "PATIENT",
+      "text": "Alright, I've got about three days of pills left, just so you know."
+    },
+    {
+      "t": 75.3,
+      "speaker": "AGENT",
+      "text": "Let me check the refill details."
+    },
+    {
+      "t": 76.3,
+      "speaker": "PATIENT",
+      "text": "Also, my pharmacy is the Walgreens on Speedway."
+    },
+    {
+      "t": 76.3,
+      "speaker": "AGENT",
+      "text": "Sure."
+    },
+    {
+      "t": 89.1,
+      "speaker": "PATIENT",
+      "text": "It's in Tucson, Arizona."
+    },
+    {
+      "t": 90.1,
+      "speaker": "AGENT",
+      "text": "I need one more detail to match the right Walgreens. What city and state is it in or the zip code?"
+    },
+    {
+      "t": 103.8,
+      "speaker": "PATIENT",
+      "text": "It's near Swan Road, that should be the one."
+    },
+    {
+      "t": 104.6,
+      "speaker": "AGENT",
+      "text": "I have a Walgreens on Speedway in Tucson, Arizona. I just need the zip code or the nearest cross street so I can confirm the right one."
+    },
+    {
+      "t": 112.6,
+      "speaker": "PATIENT",
+      "text": "Great, that sounds right."
+    },
+    {
+      "t": 112.8,
+      "speaker": "AGENT",
+      "text": "I'll confirm the Walgreens on Speedway near Swan Road."
+    },
+    {
+      "t": 128.7,
+      "speaker": "AGENT",
+      "text": "Sure. What pharmacy would you like us to use for the medication refill? Please share the pharmacy name and, if you have it, the address, phone, or fax, too."
+    },
+    {
+      "t": 129.1,
+      "speaker": "PATIENT",
+      "text": "It's the Walgreens on Speedway in Tucson, Arizona, near Swan Road."
+    },
+    {
+      "t": 173.8,
+      "speaker": "PATIENT",
+      "text": "Yeah, that sounds like the right one."
+    },
+    {
+      "t": 175.7,
+      "speaker": "AGENT",
+      "text": "Found a Walgreens on Speedway in Tucson. The closest match looks like Walgreens drugstore number 099 53 at 7885 East Speedway Boulevard Tucson zip code 857 10 Zeppelin, I found a Walgreens on Speedway in Tucson The closest match looks like Walgreens drugstore number 09953 at 7885 East Speedway Boulevard Tucson zip code 857 10 is that the one"
+    },
+    {
+      "t": 183.0,
+      "speaker": "PATIENT",
+      "text": "It's lisinopril 10 milligrams, once a day."
+    },
+    {
+      "t": 184.2,
+      "speaker": "AGENT",
+      "text": "Which meditation do you need refilled today?"
+    },
+    {
+      "t": 199.9,
+      "speaker": "AGENT",
+      "text": "Which pharmacy would you like us to use for your medication request? Please share the pharmacy name and, if you have it, the address, phone number, or fax number."
+    },
+    {
+      "t": 200.1,
+      "speaker": "PATIENT",
+      "text": "It's the Walgreens on Speedway near Swan in Tucson."
+    },
+    {
+      "t": 215.1,
+      "speaker": "PATIENT",
+      "text": "Sure, it's in Arizona, zip code 85710."
+    },
+    {
+      "t": 215.5,
+      "speaker": "AGENT",
+      "text": "I need one more detail to locate the right branch. Please share the state or the zip code for the Walgreens on Speedway near Swan."
+    },
+    {
+      "t": 232.2,
+      "speaker": "PATIENT",
+      "text": "Yeah, that\u2019s the right one."
+    },
+    {
+      "t": 233.1,
+      "speaker": "AGENT",
+      "text": "I have Walgreens on East Speedway in Tucson, Arizona, zip code 85710, let me confirm the exact match."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "scenario": "reschedule",
+  "turns": [
+    {
+      "t": 7.4,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 12.6,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 13.4,
+      "speaker": "PATIENT",
+      "text": "Oh, sorry, no, this is Daniel Carter. I'm calling to adjust my appointment."
+    },
+    {
+      "t": 28.5,
+      "speaker": "AGENT",
+      "text": "Please provide the full name and date of birth of the patient so I can look up the chart."
+    },
+    {
+      "t": 28.9,
+      "speaker": "PATIENT",
+      "text": "Sure, it's Daniel Carter, and my date of birth is March 14, 1990."
+    },
+    {
+      "t": 48.6,
+      "speaker": "AGENT",
+      "text": "Just to confirm, I have your name as Daniel Carter, and your date of birth as March 14th, 1990. Is that correct? If so, please spot your first and last name for me."
+    },
+    {
+      "t": 49.5,
+      "speaker": "PATIENT",
+      "text": "Yeah, that\u2019s correct. It\u2019s D-A-N-I-E-L, and last name C-A-R-T-E-R."
+    },
+    {
+      "t": 72.3,
+      "speaker": "PATIENT",
+      "text": "Let\u2019s go with my name and date of birth. That should work."
+    },
+    {
+      "t": 73.2,
+      "speaker": "AGENT",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure I can confirm your name and date of birth again, which would you prefer?"
+    },
+    {
+      "t": 84.4,
+      "speaker": "PATIENT",
+      "text": "Sure, first name Daniel: D-A-N-I-E-L, last name Carter: C-A-R-T-E-R, and my date of birth is March 14, 1990."
+    },
+    {
+      "t": 84.4,
+      "speaker": "AGENT",
+      "text": "Please spell your first and last name for me one more time and confirm your date of birth."
+    },
+    {
+      "t": 112.4,
+      "speaker": "AGENT",
+      "text": "something's not right. I'm unable to verify your information at the moment. I'll let our clinic support team know so they can follow up with you. Please stay on the line while I document this for our team."
+    },
+    {
+      "t": 112.6,
+      "speaker": "PATIENT",
+      "text": "Actually, could we just try rescheduling my appointment now if possible?"
+    },
+    {
+      "t": 123.5,
+      "speaker": "PATIENT",
+      "text": "Oh, actually, I just want to move my appointment"
+    },
+    {
+      "t": 124.0,
+      "speaker": "AGENT",
+      "text": "Connecting you to a representative. Please wait."
+    },
+    {
+      "t": 128.5,
+      "speaker": "AGENT",
+      "text": "Hello. You've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "t": 128.6,
+      "speaker": "PATIENT",
+      "text": "Wait, I still need to reschedule\u2014hello?"
+    }
+  ]
+}

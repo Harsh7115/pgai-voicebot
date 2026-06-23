@@ -1,0 +1,41 @@
+Scenario: interruption_test
+============================================================
+
+[00:06] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[00:13] PATIENT: Oh, sorry, yeah, I just need to book something this week.
+
+[00:13] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?
+
+[00:22] AGENT: Can you please provide your date of birth?
+
+[00:22] PATIENT: Yeah, it's November 30, 1992.
+
+[00:38] PATIENT: Actually, it's Marcus, not Robert. It's just a quick new appointment I need to set up.
+
+[00:39] AGENT: Thanks Robert. What type of appointment do you need? Is this for a new concern, a follow-up, a routine visit or something else?
+
+[00:48] AGENT: Thanks for clarifying Marcus
+
+[00:52] PATIENT: Yeah, that's right, a new patient consultation.
+
+[00:52] AGENT: Just to confirm, you'd like to book a new patient consultation, correct?
+
+[01:03] AGENT: Do you have a specific provider you'd like to see or are you open to the first available?
+
+[01:03] PATIENT: I'm open to the first available.
+
+[01:13] AGENT: We have openings this week and early next week. Do you have a preferred day or time of day?
+
+[01:13] PATIENT: Um, actually, I was thinking, maybe Thursday afternoon?
+
+[01:36] PATIENT: Let's go with 3 p.m., that works for me.
+
+[01:36] AGENT: We have Thursday afternoon openings with Dr. Dougie Houser. The first available is at 3 p.m. followed by 3.45 p.m. and 4.30 p.m. Would you like to book one of these times?
+
+[01:58] AGENT: You're all set for a new patient consultation on Thursday, June 25 at 3 p.m. with Dr. Dovey-Hauser. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs if you have them.
+
+[02:00] PATIENT: No, that’s all I needed. Thanks so much. Bye.
+
+[02:01] AGENT: Is there anything else I can help you with today?
+

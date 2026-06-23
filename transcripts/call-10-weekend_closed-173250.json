@@ -1,0 +1,80 @@
+{
+  "scenario": "weekend_closed",
+  "turns": [
+    {
+      "t": 8.0,
+      "speaker": "AGENT",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para espa\u00f1ol, oprima el 2."
+    },
+    {
+      "t": 14.1,
+      "speaker": "PATIENT",
+      "text": "Oh, sorry, no, this is Marcus Lee. I'm calling to set up an appointment."
+    },
+    {
+      "t": 14.2,
+      "speaker": "AGENT",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with Robert?"
+    },
+    {
+      "t": 24.4,
+      "speaker": "AGENT",
+      "text": "Please provide your full date of birth."
+    },
+    {
+      "t": 24.6,
+      "speaker": "PATIENT",
+      "text": "Sure, it's November 30, 1992."
+    },
+    {
+      "t": 40.9,
+      "speaker": "AGENT",
+      "text": "Just to confirm, can you please spell your first and last name for me? I have your date of birth as November 30, 1992."
+    },
+    {
+      "t": 41.5,
+      "speaker": "PATIENT",
+      "text": "Yeah, sure. It's M-A-R-C-U-S, and the last name is L-E-E."
+    },
+    {
+      "t": 62.9,
+      "speaker": "PATIENT",
+      "text": "I\u2019m not sure which number you have on file. Could you check by my name and date of birth?"
+    },
+    {
+      "t": 63.1,
+      "speaker": "AGENT",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again."
+    },
+    {
+      "t": 80.4,
+      "speaker": "PATIENT",
+      "text": "Of course. First name: M-A-R-C-U-S. Last name: L-E-E. And yes, the birthdate is correct."
+    },
+    {
+      "t": 81.2,
+      "speaker": "AGENT",
+      "text": "No problem. Just to be sure, can you please spell your first and last name for me one more time? And your date of birth is November 30, 1992, correct?"
+    },
+    {
+      "t": 107.6,
+      "speaker": "PATIENT",
+      "text": "Oh, actually,"
+    },
+    {
+      "t": 109.0,
+      "speaker": "AGENT",
+      "text": "Thanks, Marcus. I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document this for our team. Connecting you to a representative. Please wait."
+    },
+    {
+      "t": 113.1,
+      "speaker": "PATIENT",
+      "text": "Wait, I still need to book that Sunday 10 AM appointment."
+    },
+    {
+      "t": 113.2,
+      "speaker": "AGENT",
+      "text": "Hello. You've reached the Pretty Good AI test line. Goodbye."
+    }
+  ]
+}

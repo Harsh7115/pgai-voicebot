@@ -1,0 +1,17 @@
+Scenario: insurance
+============================================================
+
+[00:06] AGENT: This call may be recorded for quality and training purposes.
+
+[00:12] AGENT: Thanks for calling Kivit Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?
+
+[00:13] PATIENT: Hi, um, I was wondering, do you accept Blue Cross Blue Shield PPO insurance?
+
+[00:39] PATIENT: I'm just checking coverage for now. Also, could you tell me the rough cost of a visit if I pay out of pocket?
+
+[00:40] AGENT: We do accept most insurance plans, including many Blue Cross Blue Shield PPO plans. If you'd like to confirm your specific coverage or update your insurance on file, I can help with that. Are you looking to update your insurance information or just checking coverage?
+
+[01:10] PATIENT: No, that’s fine, that range helps a lot. Thanks for the info. I think I’m all set now. Appreciate it—bye.
+
+[01:10] AGENT: I don't have exact pricing, but most initial orthopedic visits range from about $150 to $300 if you pay out-of-pocket. Costs can vary based on the type of visit or procedure. For a detailed estimate, our billing team can provide specifics. Would you like me to have someone from the clinic follow up with you about pricing?
+

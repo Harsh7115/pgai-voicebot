@@ -1,0 +1,79 @@
+Scenario: refill_basic
+============================================================
+
+[00:05] PATIENT: Hi there, I'd like a refill of my blood pressure medication.
+
+[00:07] PATIENT: Hi there, how can I help you today?
+
+[00:07] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[00:07] AGENT: Thanks.
+
+[00:13] PATIENT: Hey, I just need a refill on my blood-pressure medication.
+
+[00:14] AGENT: How can I help you today?
+
+[00:26] PATIENT: Sure, do you need my information now?
+
+[00:27] AGENT: I'll document your request and let our clinic support team know. They will get back to you as soon as they can.
+
+[00:34] PATIENT: It's Robert Nguyen.
+
+[00:35] AGENT: Yes. Please tell me your first name and last name.
+
+[00:42] PATIENT: Actually, I’m already a patient there.
+
+[00:42] AGENT: I'll create a demo patient profile for Robert Nguyen.
+
+[00:54] AGENT: Your patient profile has been created successfully, and your date of birth is 7-4-2-0-0-0 for demo purposes. How may I help you today?
+
+[00:54] PATIENT: Actually, my real date of birth is January 9, 1975.
+
+[01:05] AGENT: Which medication do you need refilled today?
+
+[01:05] PATIENT: I need a refill for my lisinopril 10 milligrams.
+
+[01:14] PATIENT: Alright, I've got about three days of pills left, just so you know.
+
+[01:15] AGENT: Let me check the refill details.
+
+[01:16] PATIENT: Also, my pharmacy is the Walgreens on Speedway.
+
+[01:16] AGENT: Sure.
+
+[01:29] PATIENT: It's in Tucson, Arizona.
+
+[01:30] AGENT: I need one more detail to match the right Walgreens. What city and state is it in or the zip code?
+
+[01:43] PATIENT: It's near Swan Road, that should be the one.
+
+[01:44] AGENT: I have a Walgreens on Speedway in Tucson, Arizona. I just need the zip code or the nearest cross street so I can confirm the right one.
+
+[01:52] PATIENT: Great, that sounds right.
+
+[01:52] AGENT: I'll confirm the Walgreens on Speedway near Swan Road.
+
+[02:08] AGENT: Sure. What pharmacy would you like us to use for the medication refill? Please share the pharmacy name and, if you have it, the address, phone, or fax, too.
+
+[02:09] PATIENT: It's the Walgreens on Speedway in Tucson, Arizona, near Swan Road.
+
+[02:53] PATIENT: Yeah, that sounds like the right one.
+
+[02:55] AGENT: Found a Walgreens on Speedway in Tucson. The closest match looks like Walgreens drugstore number 099 53 at 7885 East Speedway Boulevard Tucson zip code 857 10 Zeppelin, I found a Walgreens on Speedway in Tucson The closest match looks like Walgreens drugstore number 09953 at 7885 East Speedway Boulevard Tucson zip code 857 10 is that the one
+
+[03:03] PATIENT: It's lisinopril 10 milligrams, once a day.
+
+[03:04] AGENT: Which meditation do you need refilled today?
+
+[03:19] AGENT: Which pharmacy would you like us to use for your medication request? Please share the pharmacy name and, if you have it, the address, phone number, or fax number.
+
+[03:20] PATIENT: It's the Walgreens on Speedway near Swan in Tucson.
+
+[03:35] PATIENT: Sure, it's in Arizona, zip code 85710.
+
+[03:35] AGENT: I need one more detail to locate the right branch. Please share the state or the zip code for the Walgreens on Speedway near Swan.
+
+[03:52] PATIENT: Yeah, that’s the right one.
+
+[03:53] AGENT: I have Walgreens on East Speedway in Tucson, Arizona, zip code 85710, let me confirm the exact match.
+

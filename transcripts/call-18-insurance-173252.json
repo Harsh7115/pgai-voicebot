@@ -1,0 +1,40 @@
+{
+  "scenario": "insurance",
+  "turns": [
+    {
+      "t": 6.6,
+      "speaker": "AGENT",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "t": 12.9,
+      "speaker": "AGENT",
+      "text": "Thanks for calling Kivit Point Orthopedics, part of Pretty Good AI. Am I speaking with Robert?"
+    },
+    {
+      "t": 13.9,
+      "speaker": "PATIENT",
+      "text": "Hi, um, I was wondering, do you accept Blue Cross Blue Shield PPO insurance?"
+    },
+    {
+      "t": 39.7,
+      "speaker": "PATIENT",
+      "text": "I'm just checking coverage for now. Also, could you tell me the rough cost of a visit if I pay out of pocket?"
+    },
+    {
+      "t": 40.0,
+      "speaker": "AGENT",
+      "text": "We do accept most insurance plans, including many Blue Cross Blue Shield PPO plans. If you'd like to confirm your specific coverage or update your insurance on file, I can help with that. Are you looking to update your insurance information or just checking coverage?"
+    },
+    {
+      "t": 70.0,
+      "speaker": "PATIENT",
+      "text": "No, that\u2019s fine, that range helps a lot. Thanks for the info. I think I\u2019m all set now. Appreciate it\u2014bye."
+    },
+    {
+      "t": 70.5,
+      "speaker": "AGENT",
+      "text": "I don't have exact pricing, but most initial orthopedic visits range from about $150 to $300 if you pay out-of-pocket. Costs can vary based on the type of visit or procedure. For a detailed estimate, our billing team can provide specifics. Would you like me to have someone from the clinic follow up with you about pricing?"
+    }
+  ]
+}
