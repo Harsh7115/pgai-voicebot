@@ -1,3 +1,4 @@
+# FastAPI server
 """Twilio Voice <-> OpenAI Realtime API bridge for an outbound "patient" caller.
 
 Flow:
@@ -150,9 +151,10 @@ async def media_stream(websocket: WebSocket):
         "scenario": "unknown",
         "transcript": None,
         "latest_media_ts": 0,        # ms, from Twilio inbound frames
-        "response_start_ts": None,   # ms, when current assistant response began playing
+        "response_start_ts": None,   # flag: True once first audio delta sent this turn
+        "response_audio_bytes": 0,   # total outbound bytes sent in current response
         "last_item": None,           # current assistant item id (for truncation)
-        "marks": [],                 # outstanding playback marks
+        "marks": [],                 # list[int] — bytes per unacknowledged outbound chunk
         "agent_spoke": False,
         "hanging_up": False,
     }
@@ -188,19 +190,35 @@ async def media_stream(websocket: WebSocket):
                 await openai_ws.send(json.dumps({"type": "response.create"}))
 
         async def handle_barge_in():
-            # Agent started talking while the patient was speaking -> stop the patient.
-            if state["marks"] and state["last_item"]:
-                # Just clear Twilio's playback buffer; skip server-side truncate
-                # (the Twilio media clock and our timer aren't aligned, and a bad
-                # audio_end_ms makes the Realtime API reject the call).
-                try:
-                    await websocket.send_json({"event": "clear", "streamSid": state["stream_sid"]})
-                except Exception:
-                    pass
-                recorder.flush_patient()
-                state["marks"].clear()
-                state["last_item"] = None
-                state["response_start_ts"] = None
+            if not (state["last_item"] and state["response_audio_bytes"] > 0):
+                return
+            try:
+                await websocket.send_json({"event": "clear", "streamSid": state["stream_sid"]})
+            except Exception:
+                pass
+
+            # Bytes still in Twilio's playback buffer = sum of unacknowledged mark sizes.
+            # Bytes confirmed played = total sent minus buffered.
+            # G.711 u-law @ 8 kHz: 8 bytes = 1 ms.
+            buffered_bytes = sum(state["marks"])
+            played_bytes   = state["response_audio_bytes"] - buffered_bytes
+            audio_end_ms   = max(0, played_bytes // 8)
+
+            try:
+                await openai_ws.send(json.dumps({
+                    "type": "conversation.item.truncate",
+                    "item_id": state["last_item"],
+                    "content_index": 0,
+                    "audio_end_ms": audio_end_ms,
+                }))
+            except Exception as e:
+                print(f"[barge-in] truncate failed: {e}")
+
+            recorder.flush_patient()
+            state["marks"].clear()
+            state["last_item"] = None
+            state["response_start_ts"] = None
+            state["response_audio_bytes"] = 0
 
         async def from_twilio():
             try:
@@ -251,14 +269,16 @@ async def media_stream(websocket: WebSocket):
                         print(f"[openai] {t}")
 
                     if t == "response.output_audio.delta" and resp.get("delta"):
-                        recorder.add_patient_audio(base64.b64decode(resp["delta"]))
+                        chunk = base64.b64decode(resp["delta"])
+                        recorder.add_patient_audio(chunk)
+                        state["response_audio_bytes"] += len(chunk)
                         await websocket.send_json({
                             "event": "media",
                             "streamSid": state["stream_sid"],
                             "media": {"payload": resp["delta"]},
                         })
                         if state["response_start_ts"] is None:
-                            state["response_start_ts"] = state["latest_media_ts"]
+                            state["response_start_ts"] = True
                         if resp.get("item_id"):
                             state["last_item"] = resp["item_id"]
                         await websocket.send_json({
@@ -266,7 +286,7 @@ async def media_stream(websocket: WebSocket):
                             "streamSid": state["stream_sid"],
                             "mark": {"name": "part"},
                         })
-                        state["marks"].append("part")
+                        state["marks"].append(len(chunk))
 
                     elif t == "input_audio_buffer.speech_started":
                         state["agent_spoke"] = True
